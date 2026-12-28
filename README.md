@@ -53,7 +53,6 @@
 Our team extended DUO's synthetic-data workflow with AI-assisted rule drafting, human review and deterministic constraint validation.
 
 - **71.87% → 0%** rule-violating records on the team's 50,000-row benchmark.
-(https://github.com/ann1ke/Hackathon-/commit/b648a5850ab4045043f61ab63178c7d122a5eed2) across ten matched cases.
 
 ### [Joker Study](https://github.com/Mirashinh/joker-study-app)
 
